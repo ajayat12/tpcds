@@ -1,0 +1,53 @@
+unique_name: MAS_DSP_BUSINESS_LINE.dataset
+object_type: dataset
+label: MAS_DSP_BUSINESS_LINE
+connection_id: vf-pt-datahub.connection
+table: t_business_line_ict7_atscale_freeze
+
+columns:
+  - name: BL_FR_Group
+    data_type: string
+  - name: BL_Global_1
+    data_type: string
+  - name: BL_Global_1_ID
+    data_type: string
+  - name: BL_Global_2
+    data_type: string
+  - name: BL_Global_2_ID
+    data_type: string
+  - name: BL_Global_3
+    data_type: string
+  - name: BL_Global_3_ID
+    data_type: string
+  - name: BL_Global_4
+    data_type: string
+  - name: BL_Global_4_ID
+    data_type: string
+  - name: BL_Global_5
+    data_type: string
+  - name: BL_Global_5_ID
+    data_type: string
+  - name: BUSINESS_LN_AREA
+    data_type: string
+  - name: BUSINESS_LN_AREA_ID
+    data_type: string
+  - name: BUSINESS_LN_CODE
+    data_type: string
+  - name: BUSINESS_LN_CODE_ID
+    data_type: string
+  - name: BUSINESS_LN_DESC
+    data_type: string
+  - name: BUSINESS_LN_DESC_ID
+    data_type: string
+  - name: BUSINESS_LN_DESC_SS
+    data_type: string
+  - name: BUSINESS_LN_DESC_UPPER
+    data_type: string
+    sql: UPPER(BUSINESS_LN_DESC)
+  - name: DW_BUSINESS_LN_ID
+    data_type: string
+  - name: DW_FREEZE_BUSINESS_LN_ID
+    data_type: string
+    sql: "CONCAT(DW_BUSINESS_LN_ID,'-',PART_DATE)"
+  - name: PART_DATE
+    data_type: long

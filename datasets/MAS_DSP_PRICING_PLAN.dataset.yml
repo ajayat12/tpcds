@@ -1,0 +1,135 @@
+unique_name: MAS_DSP_PRICING_PLAN.dataset
+object_type: dataset
+label: MAS_DSP_PRICING_PLAN
+connection_id: vf-pt-datahub.connection
+table: t_pricing_plan_ict7_atscale_freeze
+
+columns:
+  - name: DW_FREEZE_PRICING_PLAN_ID
+    data_type: string
+    sql: "CONCAT(DW_PRICING_PLAN_ID,'-',PART_DATE)"
+  - name: DW_PRICING_PLAN_ID
+    data_type: string
+  - name: HRCHY_B_ATTRIB_1
+    data_type: string
+  - name: HRCHY_B_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_B_ATTRIB_2
+    data_type: string
+  - name: HRCHY_B_ATTRIB_2_ID
+    data_type: string
+  - name: HRCHY_B_ATTRIB_3
+    data_type: string
+  - name: HRCHY_B_ATTRIB_3_ID
+    data_type: string
+  - name: HRCHY_NG_ATTRIB_1
+    data_type: string
+  - name: HRCHY_NG_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_NG_ATTRIB_2
+    data_type: string
+  - name: HRCHY_NG_ATTRIB_2_ID
+    data_type: string
+  - name: HRCHY_NG_ATTRIB_3
+    data_type: string
+  - name: HRCHY_NG_ATTRIB_3_ID
+    data_type: string
+  - name: HRCHY_NG_ATTRIB_4
+    data_type: string
+  - name: HRCHY_NG_ATTRIB_4_ID
+    data_type: string
+  - name: PART_DATE
+    data_type: long
+  - name: PP_FR_GROUP
+    data_type: string
+  - name: PPLAN_GLOBAL_1
+    data_type: string
+  - name: PPLAN_GLOBAL_1_ID
+    data_type: string
+  - name: PPLAN_GLOBAL_2
+    data_type: string
+  - name: PPLAN_GLOBAL_2_ID
+    data_type: string
+  - name: PPLAN_GLOBAL_3
+    data_type: string
+  - name: PPLAN_GLOBAL_3_ID
+    data_type: string
+  - name: PPLAN_GLOBAL_4
+    data_type: string
+  - name: PPLAN_GLOBAL_4_ID
+    data_type: string
+  - name: PPLAN_GLOBAL_5
+    data_type: string
+  - name: PPLAN_GLOBAL_5_ID
+    data_type: string
+  - name: PRICING_PLAN_CLASS
+    data_type: string
+  - name: PRICING_PLAN_CLASS_ID
+    data_type: string
+  - name: PRICING_PLAN_CLASS_UPPER_ID
+    data_type: string
+    sql: "CONCAT(CAST(FARM_FINGERPRINT(SUBSCRIB_TYPE) AS STRING),\t\t\t\t\t\t\t\t\
+      CAST(FARM_FINGERPRINT(SUBSCRIB_CLASS) AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(PRICING_PLAN_TYPE)\
+      \ AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(UPPER(PRICING_PLAN_CLASS))\
+      \ AS STRING))"
+  - name: PRICING_PLAN_CLASS_UPPER
+    data_type: string
+    sql: UPPER(PRICING_PLAN_CLASS)
+  - name: PRICING_PLAN_CODE
+    data_type: string
+  - name: PRICING_PLAN_CODE_ID
+    data_type: string
+  - name: 'PRICING_PLAN_CODE_UPPER_ID '
+    data_type: string
+    sql: "CONCAT(CAST(FARM_FINGERPRINT(SUBSCRIB_TYPE) AS STRING),\t\t\t\t\t\t\t\t\
+      CAST(FARM_FINGERPRINT(SUBSCRIB_CLASS) AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(PRICING_PLAN_TYPE)\
+      \ AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(UPPER(PRICING_PLAN_CLASS))\
+      \ AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(UPPER(PRICING_PLAN_GROUP))\
+      \ AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(UPPER(PRICING_PLAN_DESC))\
+      \ AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(UPPER(PRICING_PLAN_CODE))\
+      \ AS STRING))"
+  - name: PRICING_PLAN_CODE_UPPER
+    data_type: string
+    sql: UPPER(PRICING_PLAN_CODE)
+  - name: PRICING_PLAN_DESC
+    data_type: string
+  - name: PRICING_PLAN_DESC_ID
+    data_type: string
+  - name: 'PRICING_PLAN_DESC_UPPER_ID '
+    data_type: string
+    sql: "CONCAT(CAST(FARM_FINGERPRINT(SUBSCRIB_TYPE) AS STRING),\t\t\t\t\t\t\t\t\
+      CAST(FARM_FINGERPRINT(SUBSCRIB_CLASS) AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(PRICING_PLAN_TYPE)\
+      \ AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(UPPER(PRICING_PLAN_CLASS))\
+      \ AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(PRICING_PLAN_GROUP) AS STRING),\t\
+      \t\tCAST(FARM_FINGERPRINT(PRICING_PLAN_DESC) AS STRING)) "
+  - name: PRICING_PLAN_DESC_UPPER
+    data_type: string
+    sql: UPPER(PRICING_PLAN_DESC)
+  - name: PRICING_PLAN_GROUP
+    data_type: string
+  - name: PRICING_PLAN_GROUP_ID
+    data_type: string
+  - name: PRICING_PLAN_GROUP_UPPER_ID
+    data_type: string
+    sql: "CONCAT(CAST(FARM_FINGERPRINT(SUBSCRIB_TYPE) AS STRING),\t\t\t\t\t\t\t\t\
+      CAST(FARM_FINGERPRINT(SUBSCRIB_CLASS) AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(PRICING_PLAN_TYPE)\
+      \ AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(UPPER(PRICING_PLAN_CLASS))\
+      \ AS STRING),\t\t\t\t\t\t\t\tCAST(FARM_FINGERPRINT(PRICING_PLAN_GROUP) AS STRING)) "
+  - name: PRICING_PLAN_GROUP_UPPER
+    data_type: string
+    sql: UPPER(PRICING_PLAN_GROUP)
+  - name: PRICING_PLAN_TYPE
+    data_type: string
+  - name: PRICING_PLAN_TYPE_ID
+    data_type: string
+  - name: PRICING_PLAN_TYPE_UPPER
+    data_type: string
+    sql: UPPER(PRICING_PLAN_TYPE)
+  - name: SUBSCRIB_CLASS
+    data_type: string
+  - name: SUBSCRIB_CLASS_ID
+    data_type: string
+  - name: SUBSCRIB_TYPE
+    data_type: string
+  - name: SUBSCRIB_TYPE_ID
+    data_type: string

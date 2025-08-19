@@ -1,0 +1,6 @@
+unique_name: Ncalls
+object_type: metric
+label: Ncalls
+calculation_method: sum
+dataset: FR_ICT7_DD_2025_COST.dataset
+column: NCALLS

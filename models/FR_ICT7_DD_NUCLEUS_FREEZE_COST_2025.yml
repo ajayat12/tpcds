@@ -1,0 +1,119 @@
+unique_name: FR_ICT7_DD_NUCLEUS_FREEZE_COST_2025
+object_type: model
+label: FR_ICT7_DD_NUCLEUS_FREEZE_COST_2025
+description: Freeze version of Interconnect 7 Usage (Cost) - Fiscal Year 2024
+include_default_drillthrough: true
+visible: true
+
+relationships:
+
+  - unique_name: FR_ICT7_DD_2025_COST.dataset_Business_Line
+    from:
+      dataset: FR_ICT7_DD_2025_COST.dataset
+      join_columns:
+        - 'DW_FREEZE_BUSINESS_LN_ID '
+    to:
+      dimension: Business Line
+      level: BL Id attribute
+
+  - unique_name: FR_ICT7_DD_2025_COST.dataset_Measurement_Unit
+    from:
+      dataset: FR_ICT7_DD_2025_COST.dataset
+      join_columns:
+        - DW_FREEZE_MEASURE_UNIT_ID
+    to:
+      dimension: Measurement Unit
+      level: MU Id attribute
+
+  - unique_name: FR_ICT7_DD_2025_COST.dataset_ICT_Item
+    from:
+      dataset: FR_ICT7_DD_2025_COST.dataset
+      join_columns:
+        - DW_FREEZE_ICT_ITEM_GROUP_ID
+    to:
+      dimension: ICT Item
+      level: DW ICT ITEM GROUP ID 1
+
+  - unique_name: FR_ICT7_DD_2025_COST.dataset_Operator
+    from:
+      dataset: FR_ICT7_DD_2025_COST.dataset
+      join_columns:
+        - DW_FREEZE_OPERATOR_ID
+    to:
+      dimension: Operator
+      level: OP Id attribute
+
+  - unique_name: FR_ICT7_DD_2025_COST.dataset_Priceable_Item
+    from:
+      dataset: FR_ICT7_DD_2025_COST.dataset
+      join_columns:
+        - DW_FREEZE_PRICEBL_ID
+    to:
+      dimension: Priceable Item
+      level: PI Id attribute
+
+  - unique_name: FR_ICT7_DD_2025_COST.dataset_Event_Date_UK
+    from:
+      dataset: FR_ICT7_DD_2025_COST.dataset
+      join_columns:
+        - DW_CALL_START_DT_ID
+    to:
+      dimension: Event Date UK
+      level: DW DT ID
+
+  - unique_name: FR_ICT7_DD_2025_COST.dataset_Pricing_Plan
+    from:
+      dataset: FR_ICT7_DD_2025_COST.dataset
+      join_columns:
+        - DW_FREEZE_PRICING_PLAN_ID
+    to:
+      dimension: Pricing Plan
+      level: PP Id attribute
+
+  - unique_name: FR_ICT7_DD_2025_COST.dataset_Integration_Date_UK
+    from:
+      dataset: FR_ICT7_DD_2025_COST.dataset
+      join_columns:
+        - DW_INTEGRATION_DT_ID
+    to:
+      dimension: Integration Date UK
+      level: Integration Date UK_DW DT ID
+
+  - unique_name: FR_ICT7_DD_2025_COST.dataset_Bill_Date_UK
+    from:
+      dataset: FR_ICT7_DD_2025_COST.dataset
+      join_columns:
+        - DW_BILL_DT_ID
+    to:
+      dimension: Bill Date UK
+      level: Bill Date UK_DW DT ID
+
+  - unique_name: FR_ICT7_DD_2025_COST.dataset_Segment
+    from:
+      dataset: FR_ICT7_DD_2025_COST.dataset
+      join_columns:
+        - 'DW_FREEZE_SERV_SEGMENT_ID  '
+    to:
+      dimension: Segment
+      level: DW SERV SEGMENT ID
+
+  - unique_name: FR_ICT7_DD_2025_COST.dataset_ISCN
+    from:
+      dataset: FR_ICT7_DD_2025_COST.dataset
+      join_columns:
+        - DW_FREEZE_ITEM_SCENARIO_ID
+    to:
+      dimension: ISCN
+      level: IS Id attribute
+
+metrics:
+
+  - unique_name: Actual Units
+
+  - unique_name: Ncalls
+
+  - unique_name: Orig Actual Units
+
+  - unique_name: Orig Ncalls
+
+  - unique_name: Total Chg Without Vat

@@ -1,0 +1,58 @@
+unique_name: Business Line
+object_type: dimension
+label: Business Line
+type: standard
+
+hierarchies:
+
+  - unique_name: Business Line
+    label: Business Line
+
+    levels:
+
+      - unique_name: BL A1 attribute
+
+      - unique_name: BL Desc attribute
+
+      - unique_name: BL Code attribute
+
+      - unique_name: BL Id attribute
+        is_hidden: true
+
+level_attributes:
+
+  - unique_name: BL A1 attribute
+    label: BL A1
+    dataset: MAS_DSP_BUSINESS_LINE.dataset
+    key_columns:
+      - BUSINESS_LN_AREA_ID
+    name_column: BUSINESS_LN_AREA
+    sort_column: BUSINESS_LN_AREA
+
+  - unique_name: BL Code attribute
+    label: BL Code
+    dataset: MAS_DSP_BUSINESS_LINE.dataset
+    key_columns:
+      - BUSINESS_LN_CODE_ID
+    name_column: BUSINESS_LN_CODE
+    sort_column: BUSINESS_LN_CODE
+
+  - unique_name: BL Desc attribute
+    label: BL Desc
+    dataset: MAS_DSP_BUSINESS_LINE.dataset
+    key_columns:
+      - BUSINESS_LN_DESC_ID
+    name_column: BUSINESS_LN_DESC
+    sort_column: BUSINESS_LN_DESC_UPPER
+
+  - unique_name: BL Id attribute
+    label: Business Line BL Id
+    is_unique_key: true
+    dataset: MAS_DSP_BUSINESS_LINE.dataset
+    key_columns:
+      - DW_FREEZE_BUSINESS_LN_ID
+    name_column: DW_FREEZE_BUSINESS_LN_ID
+
+modeler_metadata:
+  version: "0"
+  modified: "false"

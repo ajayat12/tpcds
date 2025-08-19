@@ -1,0 +1,78 @@
+unique_name: Event Date UK
+object_type: dimension
+label: Event Date UK
+type: standard
+
+hierarchies:
+
+  - unique_name: Event Date UK Dt Period UK
+    label: Event Date UK Dt Period UK
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: DP UK Year attribute
+
+      - unique_name: DP UK Month attribute
+
+      - unique_name: DW DT ID
+
+  - unique_name: Event Date UK Dt Period WK
+    label: Event Date UK Dt Period WK
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: MAS YEAR WK ID
+
+      - unique_name: MAS WEEK NAME ID
+
+      - unique_name: DW DT ID
+        is_hidden: true
+
+level_attributes:
+
+  - unique_name: DP UK Month attribute
+    label: ED UK Month
+    dataset: MAS_DSP_EVENT_DATE_UK.dataset
+    key_columns:
+      - DW_MONTH_ID
+    name_column: MAS_MONTH_ABBREVIATION
+    sort_column: DW_MONTH_ID
+
+  - unique_name: DP UK Year attribute
+    label: ED UK Year
+    dataset: MAS_DSP_EVENT_DATE_UK.dataset
+    key_columns:
+      - MAS_YEAR_UK_ID
+    name_column: MAS_YEAR_UK
+    sort_column: MAS_YEAR_UK_ID
+
+  - unique_name: DW DT ID
+    label: ED UK Day
+    is_unique_key: true
+    dataset: MAS_DSP_EVENT_DATE_UK.dataset
+    key_columns:
+      - DW_DT_ID
+    name_column: MAS_CALENDAR_DT
+    sort_column: DW_DT_ID
+
+  - unique_name: MAS WEEK NAME ID
+    label: ED WK Week
+    dataset: MAS_DSP_EVENT_DATE_UK.dataset
+    key_columns:
+      - MAS_WEEK_NAME_ID
+    name_column: MAS_WEEK_NAME
+    sort_column: MAS_WEEK_NAME_ID
+
+  - unique_name: MAS YEAR WK ID
+    label: ED WK Year
+    dataset: MAS_DSP_EVENT_DATE_UK.dataset
+    key_columns:
+      - MAS_YEAR_WK_ID
+    name_column: MAS_YEAR_WK
+    sort_column: MAS_YEAR_WK_ID
+
+modeler_metadata:
+  version: "0"
+  modified: "false"

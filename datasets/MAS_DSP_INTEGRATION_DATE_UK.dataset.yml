@@ -1,0 +1,163 @@
+unique_name: MAS_DSP_INTEGRATION_DATE_UK.dataset
+object_type: dataset
+label: MAS_DSP_INTEGRATION_DATE_UK
+connection_id: vf-pt-datahub.connection
+sql: |-
+  SELECT
+            cast(date.DW_DT_ID as int64) as DW_DT_ID
+          , c.day_name                   as DAY_NAME
+          , c.public_holiday_ind         as PUBLIC_HOLIDAY_IND
+          , c.work_day_ind               as WORK_DAY_IND
+          , date.MAS_YEAR_UK
+          , date.MAS_YEAR_UK_ID
+          , date.MAS_MONTH_ABBREVIATION
+          , date.DW_MONTH_ID
+          , date.MAS_CALENDAR_DT
+          , date.MAS_YEAR_WK
+          , cast(date.MAS_YEAR_WK as int64)        as MAS_YEAR_WK_ID
+          , concat(sunday_date.DW_DT_ID,' ','(W)') as MAS_WEEK_NAME
+          , date.MAS_WEEK_NAME_ID
+          , date.DW_YEAR_ID
+          , CAST(FORMAT_DATE("%Y%m%d", c.month_end_dt) AS INT64) as DW_MONTH_END_DT_ID
+
+  from
+            (
+                     select DISTINCT
+                              format_date("%Y%m%d", date) AS DW_DT_ID
+                            , extract(year from     date) as DW_YEAR_ID
+                            , CAST
+                                       (
+                                                CASE
+                                                         WHEN EXTRACT(MONTH FROM         date) < 4
+                                                                  THEN EXTRACT(YEAR FROM date)-1
+                                                                  ELSE EXTRACT(YEAR FROM date)
+                                                END AS string
+                                       )
+                              AS MAS_YEAR_UK
+                            , CASE
+                                       WHEN EXTRACT(MONTH FROM         date) < 4
+                                                THEN EXTRACT(YEAR FROM date)-1
+                                                ELSE EXTRACT(YEAR FROM date)
+                              END                        AS MAS_YEAR_UK_ID
+                            , FORMAT_DATE("%b %Y", date) AS MAS_MONTH_ABBREVIATION
+                            , CAST(CONCAT(CAST(EXTRACT(YEAR FROM date) AS string),
+                              (
+                                       CASE
+                                                WHEN EXTRACT(MONTH FROM date) < 10
+                                                         THEN CONCAT("0",CAST(EXTRACT(MONTH FROM date) AS string))
+                                                         ELSE CAST(EXTRACT(MONTH FROM date) AS string)
+                                       END
+                              )
+                              ) AS int64)             AS DW_MONTH_ID
+                            , FORMAT_DATE('%F', date) AS MAS_CALENDAR_DT
+                            , CAST
+                                       (
+                                                CASE
+                                                         WHEN EXTRACT(MONTH FROM         date) < 4
+                                                                  THEN EXTRACT(YEAR FROM date)-1
+                                                                  ELSE EXTRACT(YEAR FROM date)
+                                                END AS string
+                                       )
+                              AS MAS_YEAR_WK
+                            , CASE
+                                       WHEN EXTRACT(MONTH FROM         date) < 4
+                                                THEN EXTRACT(YEAR FROM date)-1
+                                                ELSE EXTRACT(YEAR FROM date)
+                              END                             AS MAS_YEAR_WK_ID
+                            , EXTRACT(week(monday) FROM date) as MAS_WEEK_NAME
+                            , CASE
+                                       WHEN EXTRACT(MONTH FROM date) < 4
+                                                THEN (EXTRACT(YEAR FROM date)-1)*10000+date_diff(date_add(date, interval -1 day), date('1992-01-01'), week)+ 1
+                                                ELSE (EXTRACT(YEAR FROM date))  *10000+date_diff(date_add(date, interval -1 day), date('1992-01-01'), week)+ 1
+                              END as MAS_WEEK_NAME_ID
+                            ,
+                      FROM
+                              UNNEST(GENERATE_DATE_ARRAY('1990-01-01', '2050-12-31')) AS date
+                     GROUP BY
+                              date
+            )
+            date
+            left join
+                      `vf-pt-datahub.vfpt_dh_lake_edw_integrated_s.d_calendar` as c
+                      on
+                                date.DW_DT_ID = c.calendar_dt
+            left join
+                      (
+                             SELECT
+                                    format_date("%F",         date) as DW_DT_ID
+                                  , extract(year from         date) as year
+                                  , EXTRACT(week(monday) FROM date) as MAS_WEEK_NAME
+                             FROM
+                                    UNNEST(GENERATE_DATE_ARRAY('1990-01-01', '2050-12-31')) AS date
+                             where
+                                    extract(DAYOFWEEK from date) = 1
+                      )
+                      sunday_date
+                      on
+                                date.MAS_WEEK_NAME  = sunday_date.MAS_WEEK_NAME
+                                and date.DW_YEAR_ID = sunday_date.year
+  group by
+            DW_DT_ID
+          , DAY_NAME
+          , PUBLIC_HOLIDAY_IND
+          , WORK_DAY_IND
+          , MAS_YEAR_UK
+          , MAS_YEAR_UK_ID
+          , MAS_MONTH_ABBREVIATION
+          , DW_MONTH_ID
+          , MAS_CALENDAR_DT
+          , MAS_YEAR_WK
+          , sunday_date.DW_DT_ID
+          , date.MAS_WEEK_NAME_ID
+          , DW_YEAR_ID
+          , DW_MONTH_END_DT_ID
+
+  UNION ALL
+  SELECT
+         19000101         as DW_DT_ID
+       , 'NA'             as DAY_NAME
+       , -1               as PUBLIC_HOLIDAY_IND
+       , -1               as WORK_DAY_IND
+       , "1900"           as MAS_YEAR_UK
+       , 1900             as MAS_YEAR_UK_ID
+       , "Jan 1900"        as MAS_MONTH_ABBREVIATION
+       , 190001           as DW_MONTH_ID
+       , "1900-01-01"     as MAS_CALENDAR_DT
+       , "1900"           as MAS_YEAR_WK
+       , 1900             as MAS_YEAR_WK_ID
+       , "1900-01-01 (W)" as MAS_WEEK_NAME
+       , 19000101         as MAS_WEEK_NAME_ID
+       , 1900             as DW_YEAR_ID
+       , 19000101         as DW_MONTH_END_DT_ID
+
+columns:
+  - name: DAY_NAME
+    data_type: string
+  - name: DW_DT_ID
+    data_type: long
+  - name: DW_MONTH_END_DT_ID
+    data_type: long
+  - name: DW_MONTH_ID
+    data_type: long
+  - name: DW_YEAR_ID
+    data_type: long
+  - name: MAS_CALENDAR_DT
+    data_type: string
+  - name: MAS_MONTH_ABBREVIATION
+    data_type: string
+  - name: MAS_WEEK_NAME
+    data_type: string
+  - name: MAS_WEEK_NAME_ID
+    data_type: long
+  - name: MAS_YEAR_UK
+    data_type: string
+  - name: MAS_YEAR_UK_ID
+    data_type: long
+  - name: MAS_YEAR_WK
+    data_type: string
+  - name: MAS_YEAR_WK_ID
+    data_type: long
+  - name: PUBLIC_HOLIDAY_IND
+    data_type: long
+  - name: WORK_DAY_IND
+    data_type: long

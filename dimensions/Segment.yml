@@ -1,0 +1,104 @@
+unique_name: Segment
+object_type: dimension
+label: Segment
+type: standard
+
+hierarchies:
+
+  - unique_name: Segment Entity
+    label: Segment Entity
+
+    levels:
+
+      - unique_name: HRCHY B ATTRIB 1 ID
+
+      - unique_name: HRCHY B ATTRIB 2 ID
+
+      - unique_name: HRCHY B ATTRIB 3 ID
+
+      - unique_name: SERV SEGMENT CODE ID
+
+      - unique_name: HRCHY B ATTRIB 4 ID
+
+      - unique_name: DW SERV SEGMENT ID
+        is_hidden: true
+
+  - unique_name: Segment Reporting
+    label: Segment Reporting
+
+    levels:
+
+      - unique_name: HRCHY C ATTRIB 1 ID
+
+      - unique_name: HRCHY C ATTRIB 2 ID
+
+      - unique_name: DW SERV SEGMENT ID
+        is_hidden: true
+
+level_attributes:
+
+  - unique_name: DW SERV SEGMENT ID
+    label: SEG Id attribute
+    is_unique_key: true
+    dataset: MAS_DSP_SERVICE_SEGMENT.dataset
+    key_columns:
+      - 'DW_FREEZE_SERV_SEGMENT_ID '
+    name_column: 'DW_FREEZE_SERV_SEGMENT_ID '
+
+  - unique_name: HRCHY B ATTRIB 1 ID
+    label: SEG A1
+    dataset: MAS_DSP_SERVICE_SEGMENT.dataset
+    key_columns:
+      - HRCHY_B_ATTRIB_1_id
+    name_column: HRCHY_B_ATTRIB_1
+    sort_column: HRCHY_B_ATTRIB_1
+
+  - unique_name: HRCHY B ATTRIB 2 ID
+    label: SEG A2
+    dataset: MAS_DSP_SERVICE_SEGMENT.dataset
+    key_columns:
+      - HRCHY_B_ATTRIB_2_id
+    name_column: HRCHY_B_ATTRIB_2
+    sort_column: HRCHY_B_ATTRIB_2
+
+  - unique_name: HRCHY B ATTRIB 3 ID
+    label: SEG A3
+    dataset: MAS_DSP_SERVICE_SEGMENT.dataset
+    key_columns:
+      - HRCHY_B_ATTRIB_3_id
+    name_column: HRCHY_B_ATTRIB_3
+    sort_column: HRCHY_B_ATTRIB_3
+
+  - unique_name: HRCHY B ATTRIB 4 ID
+    label: SEG A5
+    dataset: MAS_DSP_SERVICE_SEGMENT.dataset
+    key_columns:
+      - HRCHY_B_ATTRIB_4_id
+    name_column: HRCHY_B_ATTRIB_4
+    sort_column: HRCHY_B_ATTRIB_4
+
+  - unique_name: HRCHY C ATTRIB 1 ID
+    label: SEG C1
+    dataset: MAS_DSP_SERVICE_SEGMENT.dataset
+    key_columns:
+      - HRCHY_C_ATTRIB_1_id
+    name_column: HRCHY_C_ATTRIB_1
+
+  - unique_name: HRCHY C ATTRIB 2 ID
+    label: SEG C2
+    dataset: MAS_DSP_SERVICE_SEGMENT.dataset
+    key_columns:
+      - HRCHY_C_ATTRIB_2_id
+    name_column: HRCHY_C_ATTRIB_2
+
+  - unique_name: SERV SEGMENT CODE ID
+    label: SEG A4
+    dataset: MAS_DSP_SERVICE_SEGMENT.dataset
+    key_columns:
+      - SERV_SEGMENT_CODE_id
+    name_column: SERV_SEGMENT_CODE
+    sort_column: SERV_SEGMENT_CODE
+
+modeler_metadata:
+  version: "0"
+  modified: "false"

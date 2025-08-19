@@ -1,0 +1,127 @@
+unique_name: MAS_DSP_ICT_ITEM.dataset
+object_type: dataset
+label: MAS_DSP_ICT_ITEM
+connection_id: vf-pt-datahub.connection
+table: t_ict_item_atscale_freeze
+
+columns:
+  - name: 'DW_FREEZE_ICT_ITEM_GROUP_ID   '
+    data_type: string
+    sql: "CONCAT(DW_ICT_ITEM_GROUP_ID,'-',PART_DATE)"
+  - name: DW_ICT_ITEM_GROUP_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_1
+    data_type: string
+  - name: HRCHY_A_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_1_UPPER
+    data_type: string
+    sql: UPPER(HRCHY_A_ATTRIB_1)
+  - name: HRCHY_A_ATTRIB_2
+    data_type: string
+  - name: HRCHY_A_ATTRIB_2_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_3
+    data_type: string
+  - name: HRCHY_A_ATTRIB_3_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_4
+    data_type: string
+  - name: HRCHY_A_ATTRIB_4_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_5
+    data_type: string
+  - name: HRCHY_A_ATTRIB_5_cd
+    data_type: string
+  - name: HRCHY_A_ATTRIB_5_cd_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_5_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_6
+    data_type: string
+  - name: HRCHY_A_ATTRIB_6_cd
+    data_type: string
+  - name: HRCHY_A_ATTRIB_6_cd_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_6_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_7
+    data_type: string
+  - name: HRCHY_A_ATTRIB_7_cd
+    data_type: string
+  - name: HRCHY_A_ATTRIB_7_cd_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_7_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_8
+    data_type: string
+  - name: HRCHY_A_ATTRIB_8_cd
+    data_type: string
+  - name: HRCHY_A_ATTRIB_8_cd_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_8_ID
+    data_type: string
+  - name: HRCHY_B_ATTRIB_1
+    data_type: string
+  - name: HRCHY_B_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_B_ATTRIB_1_UPPER
+    data_type: string
+    sql: UPPER(HRCHY_B_ATTRIB_1)
+  - name: HRCHY_B_ATTRIB_2
+    data_type: string
+  - name: HRCHY_B_ATTRIB_2_ID
+    data_type: string
+  - name: HRCHY_B_ATTRIB_3
+    data_type: string
+  - name: HRCHY_B_ATTRIB_3_ID
+    data_type: string
+  - name: HRCHY_B_ATTRIB_4
+    data_type: string
+  - name: HRCHY_B_ATTRIB_4_ID
+    data_type: string
+  - name: HRCHY_C_ATTRIB_1
+    data_type: string
+  - name: HRCHY_C_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_C_ATTRIB_2
+    data_type: string
+  - name: HRCHY_C_ATTRIB_2_ID
+    data_type: string
+  - name: HRCHY_C_ATTRIB_3
+    data_type: string
+  - name: HRCHY_C_ATTRIB_3_ID
+    data_type: string
+  - name: HRCHY_C_ATTRIB_4
+    data_type: string
+  - name: HRCHY_C_ATTRIB_4_ID
+    data_type: string
+  - name: HRCHY_D_ATTRIB_1
+    data_type: string
+  - name: HRCHY_D_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_D_ATTRIB_4
+    data_type: string
+  - name: HRCHY_D_ATTRIB_4_ID
+    data_type: string
+  - name: HRCHY_D_ATTRIB_5
+    data_type: string
+  - name: HRCHY_D_ATTRIB_5_ID
+    data_type: string
+  - name: HRCHY_D_ATTRIB_6
+    data_type: string
+  - name: HRCHY_D_ATTRIB_6_ID
+    data_type: string
+  - name: PART_DATE
+    data_type: long
+  - name: PI_CODE_SS
+    data_type: string
+  - name: PI_CODE_SS_ID
+    data_type: string
+  - name: PI_CODE_SS_UPPER
+    data_type: string
+    sql: UPPER(PI_CODE_SS)
+  - name: PP_CODE_SS
+    data_type: string
+  - name: PP_CODE_SS_ID
+    data_type: string

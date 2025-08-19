@@ -1,0 +1,49 @@
+unique_name: Bill Date UK
+object_type: dimension
+label: Bill Date UK
+type: standard
+
+hierarchies:
+
+  - unique_name: Bill Date UK Dt Period UK
+    label: Bill Date UK Dt Period UK
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: Bill Date UK_DP UK Year attribute
+
+      - unique_name: Bill Date UK_DP UK Month attribute
+
+      - unique_name: Bill Date UK_DW DT ID
+
+level_attributes:
+
+  - unique_name: Bill Date UK_DP UK Month attribute
+    label: BD UK Month
+    dataset: MAS_DSP_BILL_DATE_UK.dataset
+    key_columns:
+      - DW_MONTH_ID
+    name_column: MAS_MONTH_ABBREVIATION
+    sort_column: DW_MONTH_ID
+
+  - unique_name: Bill Date UK_DP UK Year attribute
+    label: BD UK Year
+    dataset: MAS_DSP_BILL_DATE_UK.dataset
+    key_columns:
+      - MAS_YEAR_UK_ID
+    name_column: MAS_YEAR_UK
+    sort_column: MAS_YEAR_UK_ID
+
+  - unique_name: Bill Date UK_DW DT ID
+    label: BD UK Day
+    is_unique_key: true
+    dataset: MAS_DSP_BILL_DATE_UK.dataset
+    key_columns:
+      - DW_DT_ID
+    name_column: MAS_CALENDAR_DT
+    sort_column: DW_DT_ID
+
+modeler_metadata:
+  version: "0"
+  modified: "false"

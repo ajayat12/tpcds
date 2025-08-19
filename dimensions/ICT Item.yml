@@ -1,0 +1,319 @@
+unique_name: ICT Item
+object_type: dimension
+label: ICT Item
+type: standard
+
+hierarchies:
+
+  - unique_name: II Copas Bearer Technology
+    label: II Copas Bearer Technology
+
+    levels:
+
+      - unique_name: HRCHY A ATTRIB 8 Cd
+
+      - unique_name: HRCHY A ATTRIB 8 ID 1
+
+      - unique_name: DW ICT ITEM GROUP ID 1
+        is_hidden: true
+
+  - unique_name: II Copas Customer Type
+    label: II Copas Customer Type
+
+    levels:
+
+      - unique_name: HRCHY A ATTRIB 6 Cd
+
+      - unique_name: HRCHY A ATTRIB 6 ID 1
+
+      - unique_name: DW ICT ITEM GROUP ID 1
+        is_hidden: true
+
+  - unique_name: II Copas Segment
+    label: II Copas Segment
+
+    levels:
+
+      - unique_name: HRCHY A ATTRIB 5 Cd
+
+      - unique_name: HRCHY A ATTRIB 5 ID 1
+
+      - unique_name: DW ICT ITEM GROUP ID 1
+        is_hidden: true
+
+  - unique_name: II Copas Traffic
+    label: II Copas Traffic
+
+    levels:
+
+      - unique_name: HRCHY A ATTRIB 7 Cd
+
+      - unique_name: HRCHY A ATTRIB 7 ID 1
+
+      - unique_name: DW ICT ITEM GROUP ID 1
+        is_hidden: true
+
+  - unique_name: II Hrc Detail View
+    label: II Hrc Detail View
+
+    levels:
+
+      - unique_name: HRCHY A ATTRIB 1 ID
+
+      - unique_name: HRCHY A ATTRIB 2 ID
+
+      - unique_name: DW ICT ITEM GROUP ID 1
+        is_hidden: true
+
+  - unique_name: II Hrc ICT View
+    label: II Hrc ICT View
+
+    levels:
+
+      - unique_name: ICT Item_HRCHY B ATTRIB 1 ID
+
+      - unique_name: ICT Item_HRCHY B ATTRIB 2 ID
+
+      - unique_name: DW ICT ITEM GROUP ID 1
+        is_hidden: true
+
+  - unique_name: II Hrc Usage
+    label: II Hrc Usage
+
+    levels:
+
+      - unique_name: HRCHY C ATTRIB 1 ID 1
+
+      - unique_name: HRCHY C ATTRIB 2 ID 1
+
+      - unique_name: HRCHY C ATTRIB 3 ID 1
+
+      - unique_name: DW ICT ITEM GROUP ID 1
+        is_hidden: true
+
+  - unique_name: II SAP Account  EVO
+    label: II SAP Account  EVO
+
+    levels:
+
+      - unique_name: HRCHY D ATTRIB 1 ID 1
+
+      - unique_name: DW ICT ITEM GROUP ID 1
+        is_hidden: true
+
+  - unique_name: II Segment
+    label: II Segment
+
+    levels:
+
+      - unique_name: HRCHY D ATTRIB 4 ID 1
+
+      - unique_name: HRCHY D ATTRIB 5 ID 1
+
+      - unique_name: HRCHY D ATTRIB 6 ID 1
+
+      - unique_name: DW ICT ITEM GROUP ID 1
+        is_hidden: true
+
+  - unique_name: Priceable Item
+    label: Priceable Item
+
+    levels:
+
+      - unique_name: PI CODE SS ID
+
+      - unique_name: DW ICT ITEM GROUP ID 1
+        is_hidden: true
+
+  - unique_name: II Pricing Plan
+    label: 'Pricing Plan '
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: PP CODE SS ID
+
+      - unique_name: DW ICT ITEM GROUP ID 1
+        is_hidden: true
+
+level_attributes:
+
+  - unique_name: DW ICT ITEM GROUP ID 1
+    label: II Id
+    is_unique_key: true
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - 'DW_FREEZE_ICT_ITEM_GROUP_ID   '
+    name_column: 'DW_FREEZE_ICT_ITEM_GROUP_ID   '
+
+  - unique_name: HRCHY A ATTRIB 1 ID
+    label: II DV 1
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_1_ID
+    name_column: HRCHY_A_ATTRIB_1
+    sort_column: HRCHY_A_ATTRIB_1_UPPER
+
+  - unique_name: HRCHY A ATTRIB 2 ID
+    label: II DV 2
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_2_ID
+    name_column: HRCHY_A_ATTRIB_2
+    sort_column: HRCHY_A_ATTRIB_2
+
+  - unique_name: HRCHY A ATTRIB 5 Cd
+    label: II CSEG 1
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_5_cd_ID
+    name_column: HRCHY_A_ATTRIB_5_cd
+    sort_column: HRCHY_A_ATTRIB_5_cd
+
+  - unique_name: HRCHY A ATTRIB 5 ID 1
+    label: II CSEG 2
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_5_ID
+    name_column: HRCHY_A_ATTRIB_5
+    sort_column: HRCHY_A_ATTRIB_5
+
+  - unique_name: HRCHY A ATTRIB 6 Cd
+    label: II CCT 1
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_6_cd_ID
+    name_column: HRCHY_A_ATTRIB_6_cd
+    sort_column: HRCHY_A_ATTRIB_6_cd
+
+  - unique_name: HRCHY A ATTRIB 6 ID 1
+    label: II CCT 2
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_6_ID
+    name_column: HRCHY_A_ATTRIB_6
+    sort_column: HRCHY_A_ATTRIB_6
+
+  - unique_name: HRCHY A ATTRIB 7 Cd
+    label: II CTF 1
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_7_cd_ID
+    name_column: HRCHY_A_ATTRIB_7_cd
+    sort_column: HRCHY_A_ATTRIB_7_cd
+
+  - unique_name: HRCHY A ATTRIB 7 ID 1
+    label: II CTF 2
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_7_ID
+    name_column: HRCHY_A_ATTRIB_7
+    sort_column: HRCHY_A_ATTRIB_7
+
+  - unique_name: HRCHY A ATTRIB 8 Cd
+    label: II CBT 1
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_8_cd_ID
+    name_column: HRCHY_A_ATTRIB_8_cd
+    sort_column: HRCHY_A_ATTRIB_8_cd
+
+  - unique_name: HRCHY A ATTRIB 8 ID 1
+    label: II CBT 2
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_8_ID
+    name_column: HRCHY_A_ATTRIB_8
+    sort_column: HRCHY_A_ATTRIB_8
+
+  - unique_name: HRCHY C ATTRIB 1 ID 1
+    label: II USG1
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_C_ATTRIB_1_ID
+    name_column: HRCHY_C_ATTRIB_1
+    sort_column: HRCHY_C_ATTRIB_1
+
+  - unique_name: HRCHY C ATTRIB 2 ID 1
+    label: II USG2
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_C_ATTRIB_2_ID
+    name_column: HRCHY_C_ATTRIB_2
+    sort_column: HRCHY_C_ATTRIB_2
+
+  - unique_name: HRCHY C ATTRIB 3 ID 1
+    label: II USG3
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_C_ATTRIB_3_ID
+    name_column: HRCHY_C_ATTRIB_3
+    sort_column: HRCHY_C_ATTRIB_3
+
+  - unique_name: HRCHY D ATTRIB 1 ID 1
+    label: II SAP AEVO
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_D_ATTRIB_1_ID
+    name_column: HRCHY_D_ATTRIB_1
+    sort_column: HRCHY_D_ATTRIB_1
+
+  - unique_name: HRCHY D ATTRIB 4 ID 1
+    label: II SEG1
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_D_ATTRIB_4_ID
+    name_column: HRCHY_D_ATTRIB_4
+    sort_column: HRCHY_D_ATTRIB_4
+
+  - unique_name: HRCHY D ATTRIB 5 ID 1
+    label: II SEG2
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_D_ATTRIB_5_ID
+    name_column: HRCHY_D_ATTRIB_5
+    sort_column: HRCHY_D_ATTRIB_5
+
+  - unique_name: HRCHY D ATTRIB 6 ID 1
+    label: II SEG3
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_D_ATTRIB_6_ID
+    name_column: HRCHY_D_ATTRIB_6
+    sort_column: HRCHY_D_ATTRIB_6
+
+  - unique_name: ICT Item_HRCHY B ATTRIB 1 ID
+    label: II IV 1
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_B_ATTRIB_1_ID
+    name_column: HRCHY_B_ATTRIB_1
+    sort_column: HRCHY_B_ATTRIB_1_UPPER
+
+  - unique_name: ICT Item_HRCHY B ATTRIB 2 ID
+    label: II IV 2
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - HRCHY_B_ATTRIB_2_ID
+    name_column: HRCHY_B_ATTRIB_2
+    sort_column: HRCHY_B_ATTRIB_2
+
+  - unique_name: PI CODE SS ID
+    label: II PI Code
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - PI_CODE_SS_ID
+    name_column: PI_CODE_SS
+    sort_column: PI_CODE_SS_UPPER
+
+  - unique_name: PP CODE SS ID
+    label: II PP Code
+    dataset: MAS_DSP_ICT_ITEM.dataset
+    key_columns:
+      - PP_CODE_SS_ID
+    name_column: PP_CODE_SS
+    sort_column: PP_CODE_SS
+
+modeler_metadata:
+  version: "0"
+  modified: "false"

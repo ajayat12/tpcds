@@ -1,0 +1,6 @@
+unique_name: Orig_NCalls_1
+object_type: metric
+label: Orig NCalls
+calculation_method: sum
+dataset: FR_ICT7_DD_2025_REV.dataset
+column: ORIG_NCALLS

@@ -1,0 +1,38 @@
+unique_name: Operator
+object_type: dimension
+label: Operator
+type: standard
+
+hierarchies:
+
+  - unique_name: Operator
+    label: Operator
+
+    levels:
+
+      - unique_name: OP Code attribute
+
+      - unique_name: OP Id attribute
+        is_hidden: true
+
+level_attributes:
+
+  - unique_name: OP Code attribute
+    label: OP CD
+    dataset: MAS_DSP_OPERATOR.dataset
+    key_columns:
+      - OPERATOR_CODE
+    name_column: OPERATOR_CODE
+    sort_column: OPERATOR_CODE
+
+  - unique_name: OP Id attribute
+    label: Operator OP Id
+    is_unique_key: true
+    dataset: MAS_DSP_OPERATOR.dataset
+    key_columns:
+      - DW_FREEZE_OPERATOR_ID
+    name_column: DW_FREEZE_OPERATOR_ID
+
+modeler_metadata:
+  version: "0"
+  modified: "false"

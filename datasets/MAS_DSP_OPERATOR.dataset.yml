@@ -1,0 +1,18 @@
+unique_name: MAS_DSP_OPERATOR.dataset
+object_type: dataset
+label: MAS_DSP_OPERATOR
+connection_id: vf-pt-datahub.connection
+table: t_ict7_operator_atscale_freeze
+
+columns:
+  - name: DW_FREEZE_OPERATOR_ID
+    data_type: string
+    sql: "CONCAT(DW_OPERATOR_ID,'-',PART_DATE)"
+  - name: DW_OPERATOR_ID
+    data_type: string
+  - name: OPERATOR_CODE
+    data_type: string
+  - name: OPERATOR_NAME
+    data_type: string
+  - name: PART_DATE
+    data_type: long

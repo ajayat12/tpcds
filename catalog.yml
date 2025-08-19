@@ -1,0 +1,9 @@
+unique_name: FR_ICT7_DD_NUCLEUS_FREEZE_2025.catalog
+object_type: catalog
+label: FR_ICT7_DD_NUCLEUS_FREEZE_2025
+version: 1.1
+aggressive_agg_promotion: false
+build_speculative_aggs: false
+dataset_properties:
+  MAS_DSP_PRICEABLE_ITEM_ICT7.dataset:
+    allow_aggregates: false

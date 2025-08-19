@@ -1,0 +1,76 @@
+unique_name: MAS_DSP_ITEM_SCENARIO.dataset
+object_type: dataset
+label: MAS_DSP_ITEM_SCENARIO
+connection_id: vf-pt-datahub.connection
+table: t_item_scenario_ict7_atscale_freeze
+
+columns:
+  - name: DW_FREEZE_ITEM_SCENARIO_ID
+    data_type: string
+    sql: "CONCAT(DW_ITEM_SCENARIO_ID,'-',PART_DATE)"
+  - name: DW_ITEM_SCENARIO_ID
+    data_type: string
+  - name: IS_FR_Group
+    data_type: string
+  - name: IS_Global_1
+    data_type: string
+  - name: IS_Global_1_ID
+    data_type: string
+  - name: IS_Global_2
+    data_type: string
+  - name: IS_Global_2_ID
+    data_type: string
+  - name: IS_Global_3
+    data_type: string
+  - name: IS_Global_3_ID
+    data_type: string
+  - name: IS_Global_4
+    data_type: string
+  - name: IS_Global_4_ID
+    data_type: string
+  - name: IS_Global_5
+    data_type: string
+  - name: IS_Global_5_ID
+    data_type: string
+  - name: ISCN_BILLING_TYPE
+    data_type: string
+  - name: ISCN_BILLING_TYPE_ID
+    data_type: string
+  - name: ISCN_IFRS15_DESC
+    data_type: string
+  - name: ISCN_IFRS15_ID
+    data_type: string
+  - name: MOV_TYPE_CODE
+    data_type: string
+  - name: MOV_TYPE_CODE_ID
+    data_type: string
+  - name: MOV_TYPE_DESC
+    data_type: string
+  - name: MOV_TYPE_DESC_ID
+    data_type: string
+  - name: NATURE_TYPE_CODE
+    data_type: string
+  - name: NATURE_TYPE_CODE_ID
+    data_type: string
+  - name: NATURE_TYPE_DESC
+    data_type: string
+  - name: NATURE_TYPE_DESC_ID
+    data_type: string
+  - name: OPERATION_TYPE_CODE
+    data_type: string
+  - name: OPERATION_TYPE_CODE_ID
+    data_type: string
+  - name: OPERATION_TYPE_DESC
+    data_type: string
+  - name: OPERATION_TYPE_DESC_ID
+    data_type: string
+  - name: PART_DATE
+    data_type: long
+  - name: VALUE_TYPE_CODE
+    data_type: string
+  - name: VALUE_TYPE_CODE_ID
+    data_type: string
+  - name: VALUE_TYPE_DESC
+    data_type: string
+  - name: VALUE_TYPE_DESC_ID
+    data_type: string

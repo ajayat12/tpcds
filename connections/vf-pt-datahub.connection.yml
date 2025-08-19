@@ -1,0 +1,6 @@
+unique_name: vf-pt-datahub.connection
+label: vf-pt-datahub
+object_type: connection
+as_connection: vf-pt-datahub
+database: vf-pt-datahub
+schema: vfpt_dh_lake_processed_dhmgmt_olap_s

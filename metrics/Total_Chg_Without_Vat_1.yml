@@ -1,0 +1,6 @@
+unique_name: Total_Chg_Without_Vat_1
+object_type: metric
+label: Total Chg Without Vat
+calculation_method: sum
+dataset: FR_ICT7_DD_2025_REV.dataset
+column: TOTAL_CHG_WITHOUT_VAT

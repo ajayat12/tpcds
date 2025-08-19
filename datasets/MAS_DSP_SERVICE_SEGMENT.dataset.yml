@@ -1,0 +1,76 @@
+unique_name: MAS_DSP_SERVICE_SEGMENT.dataset
+object_type: dataset
+label: MAS_DSP_SERVICE_SEGMENT
+connection_id: vf-pt-datahub.connection
+table: t_service_segment_ict7_atscale_freeze
+
+columns:
+  - name: 'DW_FREEZE_SERV_SEGMENT_ID '
+    data_type: string
+    sql: "CONCAT(DW_SERV_SEGMENT_ID,'-',PART_DATE)"
+  - name: DW_SERV_SEGMENT_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_1
+    data_type: string
+  - name: HRCHY_A_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_B_ATTRIB_1
+    data_type: string
+  - name: HRCHY_B_ATTRIB_1_id
+    data_type: string
+  - name: HRCHY_B_ATTRIB_2
+    data_type: string
+  - name: HRCHY_B_ATTRIB_2_id
+    data_type: string
+  - name: HRCHY_B_ATTRIB_3
+    data_type: string
+  - name: HRCHY_B_ATTRIB_3_id
+    data_type: string
+  - name: HRCHY_B_ATTRIB_4
+    data_type: string
+  - name: HRCHY_B_ATTRIB_4_id
+    data_type: string
+  - name: HRCHY_C_ATTRIB_1
+    data_type: string
+  - name: HRCHY_C_ATTRIB_1_id
+    data_type: string
+  - name: HRCHY_C_ATTRIB_2
+    data_type: string
+  - name: HRCHY_C_ATTRIB_2_id
+    data_type: string
+  - name: HRCHY_C_ATTRIB_3
+    data_type: string
+  - name: HRCHY_C_ATTRIB_3_id
+    data_type: string
+  - name: PART_DATE
+    data_type: long
+  - name: Seg_FR_Group
+    data_type: string
+  - name: Seg_Global_1
+    data_type: string
+  - name: Seg_Global_1_ID
+    data_type: string
+  - name: Seg_Global_2
+    data_type: string
+  - name: Seg_Global_2_ID
+    data_type: string
+  - name: Seg_Global_3
+    data_type: string
+  - name: Seg_Global_3_ID
+    data_type: string
+  - name: Seg_Global_4
+    data_type: string
+  - name: Seg_Global_4_ID
+    data_type: string
+  - name: Seg_Global_5
+    data_type: string
+  - name: Seg_Global_5_ID
+    data_type: string
+  - name: SERV_SEGMENT_CODE
+    data_type: string
+  - name: SERV_SEGMENT_CODE_id
+    data_type: string
+  - name: SERV_SEGMENT_CODE_ORIG
+    data_type: string
+  - name: SERV_SEGMENT_CODE_ORIG_ID
+    data_type: string

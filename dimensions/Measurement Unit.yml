@@ -1,0 +1,38 @@
+unique_name: Measurement Unit
+object_type: dimension
+label: Measurement Unit
+type: standard
+
+hierarchies:
+
+  - unique_name: Measurement Unit
+    label: Measurement Unit
+
+    levels:
+
+      - unique_name: MU Desc attribute
+
+      - unique_name: MU Id attribute
+        is_hidden: true
+
+level_attributes:
+
+  - unique_name: MU Desc attribute
+    label: MU Desc
+    dataset: MAS_DSP_MEASUREMENT_UNIT.dataset
+    key_columns:
+      - MAJOR_MEASURE_UNIT_DESC_ID
+    name_column: MAJOR_MEASURE_UNIT_DESC
+    sort_column: MAJOR_MEASURE_UNIT_DESC
+
+  - unique_name: MU Id attribute
+    label: MU Id attribute
+    is_unique_key: true
+    dataset: MAS_DSP_MEASUREMENT_UNIT.dataset
+    key_columns:
+      - DW_FREEZE_MEASURE_UNIT_ID
+    name_column: DW_FREEZE_MEASURE_UNIT_ID
+
+modeler_metadata:
+  version: "0"
+  modified: "false"

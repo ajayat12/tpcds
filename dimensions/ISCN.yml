@@ -1,0 +1,132 @@
+unique_name: ISCN
+object_type: dimension
+label: ISCN
+type: standard
+
+hierarchies:
+
+  - unique_name: ISCN Movement Type
+    label: ISCN Movement Type
+
+    levels:
+
+      - unique_name: IS Id - MT Desc
+
+      - unique_name: IS Id - MT Code
+
+      - unique_name: IS Id attribute
+        is_hidden: true
+
+  - unique_name: ISCN Nature Type
+    label: ISCN Nature Type
+
+    levels:
+
+      - unique_name: IS Id - NT Desc
+
+      - unique_name: IS Id - NT Code
+
+      - unique_name: IS Id attribute
+        is_hidden: true
+
+  - unique_name: ISCN Operation Type
+    label: ISCN Operation Type
+
+    levels:
+
+      - unique_name: IS Id - OT Desc
+
+      - unique_name: IS Id - OT Code
+
+      - unique_name: IS Id attribute
+        is_hidden: true
+
+  - unique_name: ISCN Value Type
+    label: ISCN Value Type
+
+    levels:
+
+      - unique_name: ISVT Desc attribute
+
+      - unique_name: ISVT Code attribute
+
+      - unique_name: IS Id attribute
+        is_hidden: true
+
+level_attributes:
+
+  - unique_name: IS Id - MT Code
+    label: ISMT Code
+    dataset: MAS_DSP_ITEM_SCENARIO.dataset
+    key_columns:
+      - MOV_TYPE_CODE_ID
+    name_column: MOV_TYPE_CODE
+    sort_column: MOV_TYPE_CODE
+
+  - unique_name: IS Id - MT Desc
+    label: ISMT Desc
+    dataset: MAS_DSP_ITEM_SCENARIO.dataset
+    key_columns:
+      - MOV_TYPE_DESC_ID
+    name_column: MOV_TYPE_DESC
+    sort_column: MOV_TYPE_DESC
+
+  - unique_name: IS Id - NT Code
+    label: ISNT Code
+    dataset: MAS_DSP_ITEM_SCENARIO.dataset
+    key_columns:
+      - NATURE_TYPE_CODE_ID
+    name_column: NATURE_TYPE_CODE
+    sort_column: NATURE_TYPE_CODE
+
+  - unique_name: IS Id - NT Desc
+    label: ISNT Desc
+    dataset: MAS_DSP_ITEM_SCENARIO.dataset
+    key_columns:
+      - NATURE_TYPE_DESC_ID
+    name_column: NATURE_TYPE_DESC
+    sort_column: NATURE_TYPE_DESC
+
+  - unique_name: IS Id - OT Code
+    label: ISOT Code
+    dataset: MAS_DSP_ITEM_SCENARIO.dataset
+    key_columns:
+      - OPERATION_TYPE_CODE_ID
+    name_column: OPERATION_TYPE_CODE
+    sort_column: OPERATION_TYPE_CODE
+
+  - unique_name: IS Id - OT Desc
+    label: ISOT Desc
+    dataset: MAS_DSP_ITEM_SCENARIO.dataset
+    key_columns:
+      - OPERATION_TYPE_DESC_ID
+    name_column: OPERATION_TYPE_DESC
+    sort_column: OPERATION_TYPE_DESC
+
+  - unique_name: IS Id attribute
+    label: ISCN Id
+    is_unique_key: true
+    dataset: MAS_DSP_ITEM_SCENARIO.dataset
+    key_columns:
+      - DW_FREEZE_ITEM_SCENARIO_ID
+    name_column: DW_FREEZE_ITEM_SCENARIO_ID
+
+  - unique_name: ISVT Code attribute
+    label: ISVT Code
+    dataset: MAS_DSP_ITEM_SCENARIO.dataset
+    key_columns:
+      - VALUE_TYPE_CODE_ID
+    name_column: VALUE_TYPE_CODE
+    sort_column: VALUE_TYPE_CODE
+
+  - unique_name: ISVT Desc attribute
+    label: ISVT Desc
+    dataset: MAS_DSP_ITEM_SCENARIO.dataset
+    key_columns:
+      - VALUE_TYPE_DESC_ID
+    name_column: VALUE_TYPE_DESC
+    sort_column: VALUE_TYPE_DESC
+
+modeler_metadata:
+  version: "0"
+  modified: "false"

@@ -1,0 +1,98 @@
+unique_name: Pricing Plan
+object_type: dimension
+label: Pricing Plan
+type: standard
+
+hierarchies:
+
+  - unique_name: Pricing Plan
+    label: Pricing Plan
+
+    levels:
+
+      - unique_name: PP A1 attribute
+
+      - unique_name: PP A2 attribute
+
+      - unique_name: PP A3 attribute
+
+      - unique_name: PP A4 attribute
+
+      - unique_name: PP A5 attribute
+
+      - unique_name: PP Desc attribute
+
+      - unique_name: PP Code attribute
+
+      - unique_name: PP Id attribute
+        is_hidden: true
+
+level_attributes:
+
+  - unique_name: PP A1 attribute
+    label: PP A1
+    dataset: MAS_DSP_PRICING_PLAN.dataset
+    key_columns:
+      - SUBSCRIB_TYPE_ID
+    name_column: SUBSCRIB_TYPE
+    sort_column: SUBSCRIB_TYPE
+
+  - unique_name: PP A2 attribute
+    label: PP A2
+    dataset: MAS_DSP_PRICING_PLAN.dataset
+    key_columns:
+      - SUBSCRIB_CLASS_ID
+    name_column: SUBSCRIB_CLASS
+    sort_column: SUBSCRIB_CLASS
+
+  - unique_name: PP A3 attribute
+    label: PP A3
+    dataset: MAS_DSP_PRICING_PLAN.dataset
+    key_columns:
+      - PRICING_PLAN_TYPE_ID
+    name_column: PRICING_PLAN_TYPE
+    sort_column: PRICING_PLAN_TYPE_UPPER
+
+  - unique_name: PP A4 attribute
+    label: PP A4
+    dataset: MAS_DSP_PRICING_PLAN.dataset
+    key_columns:
+      - PRICING_PLAN_CLASS_UPPER_ID
+    name_column: PRICING_PLAN_CLASS_UPPER
+    sort_column: PRICING_PLAN_CLASS_UPPER
+
+  - unique_name: PP A5 attribute
+    label: PP A5
+    dataset: MAS_DSP_PRICING_PLAN.dataset
+    key_columns:
+      - PRICING_PLAN_GROUP_UPPER_ID
+    name_column: PRICING_PLAN_GROUP
+    sort_column: PRICING_PLAN_GROUP_UPPER
+
+  - unique_name: PP Code attribute
+    label: PP Code
+    dataset: MAS_DSP_PRICING_PLAN.dataset
+    key_columns:
+      - 'PRICING_PLAN_CODE_UPPER_ID '
+    name_column: PRICING_PLAN_CODE
+    sort_column: PRICING_PLAN_CODE
+
+  - unique_name: PP Desc attribute
+    label: PP Desc
+    dataset: MAS_DSP_PRICING_PLAN.dataset
+    key_columns:
+      - 'PRICING_PLAN_DESC_UPPER_ID '
+    name_column: PRICING_PLAN_DESC
+    sort_column: PRICING_PLAN_DESC_UPPER
+
+  - unique_name: PP Id attribute
+    label: PP Id attribute
+    is_unique_key: true
+    dataset: MAS_DSP_PRICING_PLAN.dataset
+    key_columns:
+      - DW_FREEZE_PRICING_PLAN_ID
+    name_column: DW_FREEZE_PRICING_PLAN_ID
+
+modeler_metadata:
+  version: "0"
+  modified: "false"

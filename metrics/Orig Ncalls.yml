@@ -1,0 +1,6 @@
+unique_name: Orig Ncalls
+object_type: metric
+label: Orig NCalls
+calculation_method: sum
+dataset: FR_ICT7_DD_2025_COST.dataset
+column: ORIG_NCALLS

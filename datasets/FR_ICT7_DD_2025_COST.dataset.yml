@@ -1,0 +1,71 @@
+unique_name: FR_ICT7_DD_2025_COST.dataset
+object_type: dataset
+label: FR_ICT7_DD_2025_COST
+connection_id: vf-pt-datahub.connection
+table: t_ict7_cost_ATSCALE_FREEZE_2025
+
+columns:
+  - name: ACTUAL_UNITS
+    data_type: "decimal(38,9)"
+  - name: DW_BILL_DT_ID
+    data_type: long
+  - name: DW_BUSINESS_LN_ID
+    data_type: string
+  - name: DW_CALL_START_DT_ID
+    data_type: long
+  - name: DW_DOC_NR_ID
+    data_type: string
+  - name: 'DW_FREEZE_BUSINESS_LN_ID '
+    data_type: string
+    sql: "CONCAT(DW_BUSINESS_LN_ID,'-',CAST(format_date(\"%Y%m\",PART_DATE) AS INT64))"
+  - name: DW_FREEZE_DOC_NR_ID
+    data_type: string
+    sql: "CONCAT(DW_DOC_NR_ID,'-',CAST(format_date(\"%Y%m\",PART_DATE) AS INT64))"
+  - name: DW_FREEZE_ICT_ITEM_GROUP_ID
+    data_type: string
+    sql: "CONCAT(DW_ICT_ITEM_GROUP_ID,'-',CAST(format_date(\"%Y%m\",PART_DATE) AS\
+      \ INT64))"
+  - name: DW_FREEZE_ITEM_SCENARIO_ID
+    data_type: string
+    sql: "CONCAT(DW_ITEM_SCENARIO_ID,'-',CAST(format_date(\"%Y%m\",PART_DATE) AS INT64)) "
+  - name: DW_FREEZE_MEASURE_UNIT_ID
+    data_type: string
+    sql: "CONCAT(DW_MEASURE_UNIT_ID,'-',CAST(format_date(\"%Y%m\",PART_DATE) AS INT64))"
+  - name: DW_FREEZE_OPERATOR_ID
+    data_type: string
+    sql: "CONCAT(DW_OPERATOR_ID,'-',CAST(format_date(\"%Y%m\",PART_DATE) AS INT64))"
+  - name: DW_FREEZE_PRICEBL_ID
+    data_type: string
+    sql: "CONCAT(DW_PRICEBL_ID,'-',CAST(format_date(\"%Y%m\",PART_DATE) AS INT64))"
+  - name: DW_FREEZE_PRICING_PLAN_ID
+    data_type: string
+    sql: "CONCAT(DW_PRICING_PLAN_ID,'-',CAST(format_date(\"%Y%m\",PART_DATE) AS INT64))"
+  - name: 'DW_FREEZE_SERV_SEGMENT_ID  '
+    data_type: string
+    sql: "CONCAT(DW_SERV_SEGMENT_ID,'-',CAST(format_date(\"%Y%m\",PART_DATE) AS INT64))"
+  - name: DW_ICT_ITEM_GROUP_ID
+    data_type: string
+  - name: DW_INTEGRATION_DT_ID
+    data_type: long
+  - name: DW_ITEM_SCENARIO_ID
+    data_type: string
+  - name: DW_MEASURE_UNIT_ID
+    data_type: string
+  - name: DW_OPERATOR_ID
+    data_type: string
+  - name: DW_PRICEBL_ID
+    data_type: string
+  - name: DW_PRICING_PLAN_ID
+    data_type: string
+  - name: DW_SERV_SEGMENT_ID
+    data_type: string
+  - name: NCALLS
+    data_type: "decimal(38,9)"
+  - name: ORIG_ACTUAL_UNITS
+    data_type: "decimal(38,9)"
+  - name: ORIG_NCALLS
+    data_type: "decimal(38,9)"
+  - name: PART_DATE
+    data_type: date
+  - name: TOTAL_CHG_WITHOUT_VAT
+    data_type: "decimal(38,9)"

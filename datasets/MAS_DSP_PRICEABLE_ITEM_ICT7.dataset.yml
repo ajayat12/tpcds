@@ -1,0 +1,325 @@
+unique_name: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+object_type: dataset
+label: MAS_DSP_PRICEABLE_ITEM_ICT7
+connection_id: vf-pt-datahub.connection
+table: t_priceable_item_ict7_atscale_freeze
+
+columns:
+  - name: ACCOUNT_GROUP
+    data_type: string
+  - name: ACCOUNT_GROUP_ID
+    data_type: string
+  - name: "ACCOUNT_GROUP_UPPER\t"
+    data_type: string
+    sql: UPPER(ACCOUNT_GROUP)
+  - name: CARRIER_CODE_SS
+    data_type: string
+  - name: CARRIER_CODE_SS_ID
+    data_type: string
+  - name: CARRIER_CODE_SS_UPPER
+    data_type: string
+    sql: UPPER(CARRIER_CODE_SS)
+  - name: CARRIER_DESC_SS
+    data_type: string
+  - name: CARRIER_DESC_SS_ID
+    data_type: string
+  - name: CARRIER_DESC_SS_UPPER
+    data_type: string
+    sql: UPPER(CARRIER_DESC_SS)
+  - name: CCOA_CREDIT_ACCOUNT
+    data_type: string
+  - name: CCOA_CREDIT_ACCOUNT_ID
+    data_type: string
+  - name: CCOA_CREDIT_ACCOUNT_UPPER
+    data_type: string
+    sql: UPPER(CCOA_CREDIT_ACCOUNT)
+  - name: CCOA_DEBIT_ACCOUNT
+    data_type: string
+  - name: CCOA_DEBIT_ACCOUNT_ID
+    data_type: string
+  - name: CCOA_DEBIT_ACCOUNT_UPPER
+    data_type: string
+    sql: UPPER(CCOA_DEBIT_ACCOUNT)
+  - name: CHG_IND_DESC
+    data_type: string
+  - name: CHG_IND_DESC_ID
+    data_type: string
+  - name: CHG_IND_DESC_UPPER
+    data_type: string
+    sql: UPPER(CHG_IND_DESC)
+  - name: COST_CENTER
+    data_type: string
+  - name: COST_CENTER_ID
+    data_type: string
+  - name: DIRECTION_CODE_SS
+    data_type: string
+  - name: DIRECTION_CODE_SS_ID
+    data_type: string
+  - name: DIRECTION_DESC_SS
+    data_type: string
+  - name: DIRECTION_DESC_SS_ID
+    data_type: string
+  - name: DIRECTION_DESC_SS_UPPER
+    data_type: string
+    sql: UPPER(DIRECTION_DESC_SS)
+  - name: DW_FREEZE_PRICEBL_ID
+    data_type: string
+    sql: "CONCAT(IFNULL(DW_PRICEBL_ID, '454fffdff79da9881a29561e2e6c11beb8b0148d96ba96b88046a503b32c7760'),'-',PART_DATE)"
+  - name: DW_PRICEBL_ID
+    data_type: string
+  - name: FIN_GROUP
+    data_type: string
+  - name: FIN_GROUP_ID
+    data_type: string
+  - name: FIN_GROUP_UPPER
+    data_type: string
+    sql: "UPPER(REPLACE(FIN_GROUP,'_',' '))"
+  - name: HRCHY_A_ATTRIB_1
+    data_type: string
+  - name: HRCHY_A_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_1_UPPER_ID
+    data_type: string
+    sql: "CONCAT(UPPER(CHG_IND_DESC),'-',UPPER(HRCHY_A_ATTRIB_1))"
+  - name: HRCHY_A_ATTRIB_1_UPPER
+    data_type: string
+    sql: UPPER(HRCHY_A_ATTRIB_1)
+  - name: HRCHY_A_ATTRIB_2
+    data_type: string
+  - name: HRCHY_A_ATTRIB_2_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_2_UPPER_ID
+    data_type: string
+    sql: "CONCAT(UPPER(CHG_IND_DESC),'-',UPPER(HRCHY_A_ATTRIB_1),'-',UPPER(HRCHY_A_ATTRIB_2))"
+  - name: HRCHY_A_ATTRIB_3
+    data_type: string
+  - name: HRCHY_A_ATTRIB_3_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_3_UPPER_ID
+    data_type: string
+    sql: "CONCAT(UPPER(CHG_IND_DESC),'-',UPPER(HRCHY_A_ATTRIB_1),'-',UPPER(HRCHY_A_ATTRIB_2),'-',UPPER(HRCHY_A_ATTRIB_3))"
+  - name: HRCHY_A_ATTRIB_3_UPPER
+    data_type: string
+    sql: UPPER(HRCHY_A_ATTRIB_3)
+  - name: HRCHY_A_ATTRIB_4
+    data_type: string
+  - name: HRCHY_A_ATTRIB_4_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_4_UPPER_ID
+    data_type: string
+    sql: "CONCAT(UPPER(CHG_IND_DESC),'-',UPPER(HRCHY_A_ATTRIB_1),'-',UPPER(HRCHY_A_ATTRIB_2),'-',UPPER(HRCHY_A_ATTRIB_3),'-',UPPER(HRCHY_A_ATTRIB_4))"
+  - name: HRCHY_A_ATTRIB_4_UPPER
+    data_type: string
+    sql: UPPER(HRCHY_A_ATTRIB_4)
+  - name: HRCHY_A_ATTRIB_5
+    data_type: string
+  - name: HRCHY_A_ATTRIB_5_ID
+    data_type: string
+  - name: HRCHY_A_ATTRIB_5_UPPER_ID
+    data_type: string
+    sql: "CONCAT(UPPER(CHG_IND_DESC),'-',UPPER(HRCHY_A_ATTRIB_1),'-',UPPER(HRCHY_A_ATTRIB_2),'-',UPPER(HRCHY_A_ATTRIB_3),'-',UPPER(HRCHY_A_ATTRIB_4),'-',UPPER(HRCHY_A_ATTRIB_5))"
+  - name: HRCHY_A_ATTRIB_5_UPPER
+    data_type: string
+    sql: UPPER(HRCHY_A_ATTRIB_5)
+  - name: HRCHY_B_ATTRIB_1
+    data_type: string
+  - name: HRCHY_B_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_C_ATTRIB_1
+    data_type: string
+  - name: HRCHY_C_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_C_ATTRIB_1_UPPER
+    data_type: string
+    sql: UPPER(HRCHY_C_ATTRIB_1)
+  - name: HRCHY_E_ATTRIB_1
+    data_type: string
+  - name: HRCHY_E_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_K_ATTRIB_1_DESC
+    data_type: string
+  - name: HRCHY_K_ATTRIB_1_DESC_ID
+    data_type: string
+  - name: HRCHY_U_ATTRIB_1
+    data_type: string
+  - name: HRCHY_U_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_1
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_2
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_2_ID
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_3
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_3_ID
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_4
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_4_ID
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_5
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_5_ID
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_6
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_6_ID
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_7
+    data_type: string
+  - name: HRCHY_UK_ATTRIB_7_ID
+    data_type: string
+  - name: HRCHY_V_ATTRIB_1
+    data_type: string
+  - name: HRCHY_V_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_W_ATTRIB_1
+    data_type: string
+  - name: HRCHY_W_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_X_ATTRIB_1
+    data_type: string
+  - name: HRCHY_X_ATTRIB_1_ID
+    data_type: string
+  - name: HRCHY_Y_ATTRIB_1
+    data_type: string
+  - name: HRCHY_Y_ATTRIB_1_ID
+    data_type: string
+  - name: NETWORK_OPER_DESC_SS
+    data_type: string
+  - name: NETWORK_OPER_DESC_SS_ID
+    data_type: string
+  - name: NETWORK_OPER_SS
+    data_type: string
+  - name: NETWORK_OPER_SS_ID
+    data_type: string
+  - name: NEW_NETWORK_OPER_DESC_SS
+    data_type: string
+  - name: NEW_NETWORK_OPER_DESC_SS_ID
+    data_type: string
+  - name: NEW_NETWORK_OPER_DESC_SS_UPPER
+    data_type: string
+    sql: UPPER(NEW_NETWORK_OPER_DESC_SS)
+  - name: NEW_NETWORK_OPER_SS
+    data_type: string
+  - name: NEW_NETWORK_OPER_SS_ID
+    data_type: string
+  - name: NEW_NETWORK_OPER_SS_UPPER
+    data_type: string
+    sql: UPPER(NEW_NETWORK_OPER_SS)
+  - name: OPER_GROUP
+    data_type: string
+  - name: OPER_GROUP_ID
+    data_type: string
+  - name: OPER_GROUP_UPPER
+    data_type: string
+    sql: UPPER(OPER_GROUP)
+  - name: PART_DATE
+    data_type: long
+  - name: PRICEBL_CODE
+    data_type: string
+  - name: PRICEBL_CODE_HRC_PI
+    data_type: string
+  - name: PRICEBL_CODE_HRC_PI_ID
+    data_type: string
+  - name: PRICEBL_CODE_ID
+    data_type: string
+  - name: PRICEBL_CODE_UPPER_ID
+    data_type: string
+    sql: "CONCAT(UPPER(CHG_IND_DESC),'-',UPPER(HRCHY_A_ATTRIB_1),'-',UPPER(HRCHY_A_ATTRIB_2),'-',UPPER(HRCHY_A_ATTRIB_3),'-',UPPER(HRCHY_A_ATTRIB_4),'-',UPPER(HRCHY_A_ATTRIB_5),'-',UPPER(PRICEBL_DESC),'-',UPPER(PRICEBL_CODE))"
+  - name: PRICEBL_DESC
+    data_type: string
+  - name: PRICEBL_DESC_HRC_PI
+    data_type: string
+  - name: PRICEBL_DESC_HRC_PI_ID
+    data_type: string
+  - name: PRICEBL_DESC_ID
+    data_type: string
+  - name: PRICEBL_DESC_UPPER_ID
+    data_type: string
+    sql: "CONCAT(UPPER(CHG_IND_DESC),'-',UPPER(HRCHY_A_ATTRIB_1),'-',UPPER(HRCHY_A_ATTRIB_2),'-',UPPER(HRCHY_A_ATTRIB_3),'-',UPPER(HRCHY_A_ATTRIB_4),'-',UPPER(HRCHY_A_ATTRIB_5),'-',UPPER(PRICEBL_DESC))"
+  - name: PRICEBL_DESC_UPPER
+    data_type: string
+    sql: UPPER(PRICEBL_DESC)
+  - name: PRICEBL_ITEM_CODE_SS
+    data_type: string
+  - name: PRICEBL_ITEM_CODE_SS_ID
+    data_type: string
+  - name: PRICEBL_JURISD_CODE_SS
+    data_type: string
+  - name: PRICEBL_JURISD_CODE_SS_ID
+    data_type: string
+  - name: PROD_CODE_SS
+    data_type: string
+  - name: PROD_CODE_SS_HRC
+    data_type: string
+  - name: PROD_CODE_SS_HRC_ID
+    data_type: string
+  - name: "PROD_CODE_SS_HRC_UPPER\t"
+    data_type: string
+    sql: UPPER(PROD_CODE_SS_HRC)
+  - name: PROD_CODE_SS_ID
+    data_type: string
+  - name: PROD_DESC_SS
+    data_type: string
+  - name: PROD_DESC_SS_HRC
+    data_type: string
+  - name: PROD_DESC_SS_HRC_ID
+    data_type: string
+  - name: PROD_DESC_SS_HRC_UPPER
+    data_type: string
+    sql: 'UPPER(PROD_DESC_SS_HRC) '
+  - name: PROD_DESC_SS_ID
+    data_type: string
+  - name: PRODUCT_TYPE
+    data_type: string
+  - name: PRODUCT_TYPE_ID
+    data_type: string
+  - name: RATING_ELEMENT_CODE_SS
+    data_type: string
+  - name: RATING_ELEMENT_CODE_SS_ID
+    data_type: string
+  - name: RATING_ELEMENT_DESC_SS
+    data_type: string
+  - name: RATING_ELEMENT_DESC_SS_ID
+    data_type: string
+  - name: SAP_CREDIT_ACCOUNT
+    data_type: string
+  - name: SAP_CREDIT_ACCOUNT_ID
+    data_type: string
+  - name: SAP_CREDIT_ACCOUNT_UPPER
+    data_type: string
+    sql: UPPER(SAP_CREDIT_ACCOUNT)
+  - name: SAP_DEBIT_ACCOUNT
+    data_type: string
+  - name: SAP_DEBIT_ACCOUNT_ID
+    data_type: string
+  - name: SAP_DEBIT_ACCOUNT_UPPER
+    data_type: string
+    sql: UPPER(SAP_DEBIT_ACCOUNT)
+  - name: SOURCE_SYS
+    data_type: string
+  - name: TIER_CODE_SS
+    data_type: string
+  - name: TIER_CODE_SS_ID
+    data_type: string
+  - name: TIER_CODE_SS_UPPER
+    data_type: string
+    sql: UPPER(TIER_CODE_SS)
+  - name: TIER_DESC_SS
+    data_type: string
+  - name: TIER_DESC_SS_ID
+    data_type: string
+  - name: TIER_DESC_SS_UPPER
+    data_type: string
+    sql: "REPLACE(UPPER(TIER_DESC_SS),'-','')"
+  - name: TIER_GROUP
+    data_type: string
+  - name: TIER_GROUP_ID
+    data_type: string
+  - name: TIER_GROUP_UPPER
+    data_type: string
+    sql: UPPER(TIER_GROUP)

@@ -1,0 +1,418 @@
+unique_name: Priceable Item
+object_type: dimension
+label: Priceable Item
+type: standard
+
+hierarchies:
+
+  - unique_name: Account CCoA Credit
+    label: Priceable Item Account CCoA Credit
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: CCOA CREDIT ACCOUNT ID
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: Account CCoA Debit
+    label: Priceable Item Account CCoA Debit
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: CCOA DEBIT ACCOUNT ID
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: Account SAP Credit
+    label: Priceable Item Account SAP Credit
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: SAP CREDIT ACCOUNT ID
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: Account SAP Debit
+    label: Priceable Item Account SAP Debit
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: SAP DEBIT ACCOUNT ID
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: Aggregated Operator
+    label: Priceable Item Aggregated Operator
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: OPER GROUP ID
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: Call Dir
+    label: Priceable Item Call Dir
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: PI Id - Direction Desc
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: Fin Group
+    label: Priceable Item Fin Group
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: FIN GROUP ID
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: Network Operator
+    label: Priceable Item Network Operator
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: CARRIER DESC SS ID
+
+      - unique_name: CARRIER CODE SS ID
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: PI Operator
+    label: Priceable Item Operator
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: NETWORK OPER DESC SS ID
+
+      - unique_name: NETWORK OPER SS ID
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: PI Hrc A
+    label: Priceable Item PI Hrc A
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: PI A1
+
+      - unique_name: PI A1 attribute
+
+      - unique_name: PI A2 attribute
+
+      - unique_name: PI A3 attribute
+
+      - unique_name: PI A4 attribute
+
+      - unique_name: PI A5 attribute
+
+      - unique_name: PI Desc attribute
+
+      - unique_name: PI Code attribute
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: PI Hrc C
+    label: Priceable Item PI Hrc C
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: HRCHY B ATTRIB 1
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: Prod
+    label: Priceable Item Prod
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: ACCOUNT GROUP ID
+
+      - unique_name: PROD DESC SS HRC ID
+
+      - unique_name: PROD CODE SS HRC ID
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: Tier
+    label: Priceable Item Tier
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: TIER DESC SS ID
+
+      - unique_name: TIER CODE SS ID
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+  - unique_name: Tier Grp
+    label: Priceable Item Tier Grp
+    filter_empty: "yes"
+
+    levels:
+
+      - unique_name: TIER GROUP ID
+
+      - unique_name: PI Id attribute
+        is_hidden: true
+
+level_attributes:
+
+  - unique_name: ACCOUNT GROUP ID
+    label: PI PRD A1
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - ACCOUNT_GROUP_ID
+    name_column: ACCOUNT_GROUP
+    sort_column: "ACCOUNT_GROUP_UPPER\t"
+
+  - unique_name: CARRIER CODE SS ID
+    label: PI NOP Code
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - NEW_NETWORK_OPER_SS_ID
+    name_column: NEW_NETWORK_OPER_SS
+
+  - unique_name: CARRIER DESC SS ID
+    label: PI NOP Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - NEW_NETWORK_OPER_DESC_SS_ID
+    name_column: NEW_NETWORK_OPER_DESC_SS
+    sort_column: NEW_NETWORK_OPER_DESC_SS_UPPER
+
+  - unique_name: CCOA CREDIT ACCOUNT ID
+    label: PI ACC Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - CCOA_CREDIT_ACCOUNT_ID
+    name_column: CCOA_CREDIT_ACCOUNT
+    sort_column: CCOA_CREDIT_ACCOUNT_UPPER
+
+  - unique_name: CCOA DEBIT ACCOUNT ID
+    label: PI ACD Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - CCOA_DEBIT_ACCOUNT_ID
+    name_column: CCOA_DEBIT_ACCOUNT
+    sort_column: CCOA_DEBIT_ACCOUNT_UPPER
+
+  - unique_name: FIN GROUP ID
+    label: PI FG Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - FIN_GROUP_ID
+    name_column: FIN_GROUP
+    sort_column: FIN_GROUP_UPPER
+
+  - unique_name: HRCHY B ATTRIB 1
+    label: PI C1
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - HRCHY_C_ATTRIB_1_ID
+    name_column: HRCHY_C_ATTRIB_1
+    sort_column: HRCHY_C_ATTRIB_1_UPPER
+
+  - unique_name: NETWORK OPER DESC SS ID
+    label: PI OP Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - CARRIER_DESC_SS_ID
+    name_column: CARRIER_DESC_SS
+    sort_column: CARRIER_CODE_SS_UPPER
+
+  - unique_name: NETWORK OPER SS ID
+    label: PI OP Code
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - CARRIER_CODE_SS_ID
+    name_column: CARRIER_CODE_SS
+    sort_column: CARRIER_CODE_SS_UPPER
+
+  - unique_name: OPER GROUP ID
+    label: PI AOP Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - OPER_GROUP_ID
+    name_column: OPER_GROUP
+    sort_column: OPER_GROUP_UPPER
+
+  - unique_name: PI A1 attribute
+    label: PI A2
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_1_UPPER_ID
+    name_column: HRCHY_A_ATTRIB_1_UPPER
+    sort_column: HRCHY_A_ATTRIB_1_UPPER
+
+  - unique_name: PI A1
+    label: PI A1
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - CHG_IND_DESC_UPPER
+    name_column: CHG_IND_DESC_UPPER
+    sort_column: CHG_IND_DESC_UPPER
+    allowed_calcs_for_dma:
+      - Ancestor
+      - Descendants
+      - Lag
+      - ParallelPeriod
+      - Range
+      - Siblings
+
+  - unique_name: PI A2 attribute
+    label: PI A3
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_2_UPPER_ID
+    name_column: HRCHY_A_ATTRIB_2
+    sort_column: HRCHY_A_ATTRIB_2
+
+  - unique_name: PI A3 attribute
+    label: PI A4
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_3_UPPER_ID
+    name_column: HRCHY_A_ATTRIB_3_UPPER
+    sort_column: HRCHY_A_ATTRIB_3_UPPER
+
+  - unique_name: PI A4 attribute
+    label: PI A5
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_4_UPPER_ID
+    name_column: HRCHY_A_ATTRIB_4_UPPER
+    sort_column: HRCHY_A_ATTRIB_4_UPPER
+    allowed_calcs_for_dma:
+      - Ancestor
+      - Descendants
+      - Lag
+      - ParallelPeriod
+      - Range
+      - Siblings
+
+  - unique_name: PI A5 attribute
+    label: PI A6
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - HRCHY_A_ATTRIB_5_UPPER_ID
+    name_column: HRCHY_A_ATTRIB_5_UPPER
+    sort_column: HRCHY_A_ATTRIB_5_UPPER
+
+  - unique_name: PI Code attribute
+    label: PI Code
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - PRICEBL_CODE_UPPER_ID
+    name_column: PRICEBL_CODE
+    sort_column: PRICEBL_CODE
+
+  - unique_name: PI Desc attribute
+    label: PI Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - PRICEBL_DESC_UPPER_ID
+    name_column: PRICEBL_DESC_UPPER
+    sort_column: PRICEBL_DESC_UPPER
+
+  - unique_name: PI Id - Direction Desc
+    label: PI CD Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - DIRECTION_DESC_SS_ID
+    name_column: DIRECTION_DESC_SS
+    sort_column: DIRECTION_DESC_SS_UPPER
+
+  - unique_name: PI Id attribute
+    label: Priceable Item PI Id
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - DW_FREEZE_PRICEBL_ID
+    name_column: DW_FREEZE_PRICEBL_ID
+
+  - unique_name: PROD CODE SS HRC ID
+    label: PI PRD Code
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - PROD_CODE_SS_HRC_ID
+    name_column: PROD_CODE_SS_HRC
+    sort_column: "PROD_CODE_SS_HRC_UPPER\t"
+
+  - unique_name: PROD DESC SS HRC ID
+    label: PI PRD Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - PROD_DESC_SS_HRC_ID
+    name_column: PROD_DESC_SS_HRC
+    sort_column: PROD_DESC_SS_HRC_UPPER
+
+  - unique_name: SAP CREDIT ACCOUNT ID
+    label: PI ASC Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - SAP_CREDIT_ACCOUNT_ID
+    name_column: SAP_CREDIT_ACCOUNT
+    sort_column: SAP_CREDIT_ACCOUNT_UPPER
+
+  - unique_name: SAP DEBIT ACCOUNT ID
+    label: PI ASD Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - SAP_DEBIT_ACCOUNT_ID
+    name_column: SAP_DEBIT_ACCOUNT
+    sort_column: SAP_DEBIT_ACCOUNT_UPPER
+
+  - unique_name: TIER CODE SS ID
+    label: PI TI Code
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - TIER_CODE_SS_ID
+    name_column: TIER_CODE_SS
+    sort_column: TIER_CODE_SS_UPPER
+
+  - unique_name: TIER DESC SS ID
+    label: PI TI Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - TIER_DESC_SS_ID
+    name_column: TIER_DESC_SS
+    sort_column: TIER_DESC_SS_UPPER
+
+  - unique_name: TIER GROUP ID
+    label: PI TG Desc
+    dataset: MAS_DSP_PRICEABLE_ITEM_ICT7.dataset
+    key_columns:
+      - TIER_GROUP_ID
+    name_column: TIER_GROUP
+    sort_column: TIER_GROUP_UPPER
+
+modeler_metadata:
+  version: "0"
+  modified: "false"
